@@ -1,0 +1,9 @@
+2019 Kenya Population and Housing Census (KNBS), via openAFRICA. Licence: Creative Commons Attribution.
+Downloaded by src/01_download.py
+
+3cae1e97bd1ba3e87fd2ddfa476b471825d03d289114222269e9be52f44d3acb	internet_use.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/4974e264-8629-4439-87aa-b4b87e975565/download/distribution-of-population-age-3-years-and-above-using-internet-county-and-sub-county-2019-censu.csv
+4cf8fb47da9cbe60a6f89d4a22b70ebe68e504dde07a2518b46a7129275f30ee	mobile_phone.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/7fe4200a-cccd-41bd-b761-3d424beae754/download/distribution-of-population-age-3-years-and-above-owning-a-mobile-phone-by-area-of-residence-sex-.csv
+f43c32d5ed801ab69c960cec1d9bd65a64865bf0ad01c8ed08eb4fcb7375aeea	computer_use.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/895ac5ef-f000-48ec-8648-9b61e4009702/download/distribution-of-population-age-3-years-and-using-desktop-computer-laptop-tablet-by-county-and-su.csv
+a81842f75269d221d96f7bf08d69999901db5e62a0e46eb6c19d70801737b620	education_reached.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/260a5ae1-368a-4ef5-b07e-38b029265cd2/download/distribution-of-population-age-3-years-and-above-by-highest-level-of-education-reached-2019-cens.csv
+3f7f95162c6ed697addf2f33f4fd5dd8e9edc5aad0287b9154fe50090db302e7	electricity_lighting.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/8ba910a5-c332-4765-9a76-607fe95d3849/download/percentage-distribution-of-conventional-households-by-main-type-of-lighting-fuel-county-and-sub-.csv
+472c357d77991074741e0bed97f8a831ad3c8e766df3ced86ff119b068d07d1a	population_by_county.csv	https://open.africa/dataset/9b94fe50-9d75-4b92-be00-6354c6e6cc88/resource/da01bf5a-61d7-43e5-9009-7b54e249e984/download/kenya-population-land-area-population-density_by_county.csv
